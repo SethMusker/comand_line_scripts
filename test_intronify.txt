@@ -1,0 +1,8 @@
+Rscript .\IntronifySupercontigs.R -i .\test\VV02G08110_first3Seqs.fasta -o .\test\VV02G08110_first3Seqs_introns_and_flanks.fasta -a .VV02G08110.intronerate.gff -d "C:/Users/Seth/Google Drive/Vincetoxicum_2022/intronerate_gffs"
+
+Rscript .\IntronifySupercontigs.R -i .\test\VV02G08110_first3Seqs.fasta -o .\test\VV02G08110_first3Seqs_introns.fasta -a .VV02G08110.intronerate.gff -d "C:/Users/Seth/Google Drive/Vincetoxicum_2022/intronerate_gffs" --introns_only
+
+## test on bt cluster
+cd /scratch/bt305854/ApocynaceaeData
+Rscript IntronifySupercontigs.R -a assemblies/supercontigs/VV02G08110.fasta -d intronerate_gffs -a .VV02G08110.intronerate.gff -o assemblies/introns_and_flanks/VV02G08110_noncoding.fasta
+
